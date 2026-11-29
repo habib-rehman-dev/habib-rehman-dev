@@ -19,5 +19,7 @@ My focus is on developing **LLM-powered applications, Retrieval-Augmented Genera
 📧 **Email:** contact.habib.dev@gmail.com
 
 🎯 **Open to:** AI Engineering Internships, Junior Developer Roles, and Software Development Opportunities.
+
 ![Profile Views](https://komarev.com)
+
 

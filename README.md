@@ -20,9 +20,5 @@ My focus is on developing **LLM-powered applications, Retrieval-Augmented Genera
 
 🎯 **Open to:** AI Engineering Internships, Junior Developer Roles, and Software Development Opportunities.
 
-![Profile Views](https://komarev.com)
-
-
-![Snake animation](https://githubusercontent.com)
 
 

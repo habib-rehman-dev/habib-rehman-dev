@@ -23,3 +23,6 @@ My focus is on developing **LLM-powered applications, Retrieval-Augmented Genera
 ![Profile Views](https://komarev.com)
 
 
+![Snake animation](https://githubusercontent.com)
+
+
